@@ -1,0 +1,29 @@
+CNC MACHINE MAINTENANCE SOP
+Topic: Abnormal Vibration
+
+1. Purpose
+This procedure explains how to respond to abnormal vibration
+in CNC machines.
+
+2. Symptoms
+- Excessive machine vibration.
+- Unusual operating noise.
+- Poor machining accuracy.
+- Increased bearing temperature.
+
+3. Possible Causes
+- Loose machine mounting.
+- Worn spindle bearings.
+- Tool imbalance.
+- Incorrect cutting parameters.
+- Mechanical alignment problems.
+
+4. Recommended Precautions
+- Inform the maintenance supervisor.
+- Keep personnel away from unsafe equipment.
+- Follow the approved machine isolation procedure.
+- Do not attempt repairs without authorization.
+
+5. Maintenance Action
+A qualified maintenance engineer should inspect the machine
+and record the incident.

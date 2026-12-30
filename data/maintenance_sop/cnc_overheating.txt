@@ -1,0 +1,28 @@
+CNC MACHINE MAINTENANCE SOP
+Topic: Machine Overheating
+
+1. Purpose
+This procedure describes how to respond to machine overheating.
+
+2. Symptoms
+- High spindle temperature.
+- Excessive motor temperature.
+- Cooling system warning.
+- Unexpected temperature increase.
+
+3. Possible Causes
+- Cooling system failure.
+- Low coolant level.
+- Blocked ventilation.
+- Excessive machine load.
+- Bearing friction.
+
+4. Recommended Precautions
+- Notify the maintenance supervisor.
+- Follow the approved equipment safety procedure.
+- Do not touch hot machine components.
+- Request inspection by qualified personnel.
+
+5. Maintenance Action
+Inspect the cooling system, ventilation and spindle condition
+according to the approved maintenance procedure.

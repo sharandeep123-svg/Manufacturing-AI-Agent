@@ -1,0 +1,26 @@
+CNC MACHINE PREVENTIVE MAINTENANCE SOP
+
+1. Purpose
+To maintain CNC machine performance and reduce unexpected failures.
+
+2. Daily Inspection
+- Check machine temperature.
+- Check vibration readings.
+- Inspect lubrication levels.
+- Check coolant levels.
+- Listen for unusual noises.
+
+3. Weekly Inspection
+- Inspect machine mounting.
+- Check spindle condition.
+- Inspect electrical connections.
+- Check cooling system performance.
+
+4. Monthly Inspection
+- Inspect mechanical alignment.
+- Review machine incident history.
+- Review maintenance records.
+
+5. Safety
+Only authorized maintenance personnel should perform
+maintenance operations.
